@@ -133,11 +133,11 @@ export const PROJECTS: Project[] = [
       '1-screen mobile hero with collapsible 2-tab 3D configurator tray and trilingual EN / BM / 中文 support',
     ],
     stack: ['React', 'TypeScript', 'Three.js', 'Cloudflare Workers', 'Cal.com', 'Apps Script'],
-    image: '/images/projects/kilat-studio.webp',
+    image: '/images/projects/kilat-studio.webp?v=2',
     imageAlt: 'Kilat Studio Klang 3D BMW M4 CSL showroom desktop hero interface',
     gallery: [
       {
-        src: '/images/projects/kilat-studio.webp',
+        src: '/images/projects/kilat-studio.webp?v=2',
         label: '3D Showroom Hero',
         alt: 'Kilat Studio Klang 3D BMW M4 CSL hero showroom',
       },
@@ -217,7 +217,7 @@ export const PROJECTS: Project[] = [
       'Automated continuous deployment workflow synced directly from GitHub',
     ],
     stack: ['HTML5', 'CSS3', 'JavaScript', 'Local SEO', 'GitHub CI/CD', 'Edge CDN'],
-    image: '/images/projects/gmc-multimedia.webp',
+    image: '/images/projects/gmc-multimedia.webp?v=2',
     imageAlt: 'G.M.C Multimedia Center computer and hardware retail website preview',
     liveUrl: 'https://gmc-multimedia-computer.netlify.app/',
     liveLabel: 'Visit Live Website',
@@ -244,7 +244,7 @@ export const PROJECTS: Project[] = [
       'Delivered 3 production Microsoft Power Apps for on-site QA inspection and IT asset tracking',
     ],
     stack: ['Python', 'Flask', 'Microsoft Graph API', 'PnP PowerShell', 'Novade Cloud', 'Power Apps'],
-    image: '/images/projects/chinhin-engine.webp',
+    image: '/images/projects/chinhin-engine.webp?v=2',
     imageAlt: 'Chin Hin Property Development CHGP CHQESH Assessment Dashboard with Novade sync and SharePoint upload',
   },
   {
