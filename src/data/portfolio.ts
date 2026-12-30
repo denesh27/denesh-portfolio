@@ -173,9 +173,14 @@ export const PROJECTS: Project[] = [
       'Dynamic multi-unit price calculator with automatic volume discounts and zero-cost Sheets ledger persistence',
     ],
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Cloudflare Workers', 'Google Apps Script'],
-    image: '/images/projects/sejukklang-crm.webp',
-    imageAlt: 'SejukKlang Aircond Executive CRM and Live PDF Receipt Generator interface',
+    image: '/images/projects/sejukklang-hero.webp',
+    imageAlt: 'SejukKlang Aircond homepage hero for Kapar and Klang aircond servicing',
     gallery: [
+      {
+        src: '/images/projects/sejukklang-hero.webp',
+        label: 'Website Hero',
+        alt: 'SejukKlang Aircond homepage hero interface',
+      },
       {
         src: '/images/projects/sejukklang-crm.webp',
         label: 'RM0 Boss CRM & Receipts',
@@ -240,7 +245,7 @@ export const PROJECTS: Project[] = [
     ],
     stack: ['Python', 'Flask', 'Microsoft Graph API', 'PnP PowerShell', 'Novade Cloud', 'Power Apps'],
     image: '/images/projects/chinhin-engine.webp',
-    imageAlt: 'Enterprise inspection reporting and SharePoint automation architecture preview',
+    imageAlt: 'Chin Hin Property Development CHGP CHQESH Assessment Dashboard with Novade sync and SharePoint upload',
   },
   {
     id: 'mr-tasky',
