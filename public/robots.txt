@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denesh-portfolio.denesh040427.workers.dev/sitemap.xml

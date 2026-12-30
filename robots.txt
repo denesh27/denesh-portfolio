@@ -1,6 +1,0 @@
-# Robots.txt for Denesh Baskaran Portfolio
-User-agent: *
-Allow: /
-
-# Sitemap link for Google Search Console & Bing Webmaster Tools
-Sitemap: https://denesh-portfolio.netlify.app/sitemap.xml
