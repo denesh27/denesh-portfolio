@@ -270,7 +270,7 @@ export const PROJECTS: Project[] = [
     stack: ['PostgreSQL', 'Express', 'React', 'Node.js', 'Leaflet.js', 'JWT'],
     image: '/images/projects/mr-tasky.webp',
     imageAlt: 'Mr. Tasky geolocation service marketplace interface',
-    liveUrl: 'https://mr-tasky-frontend-trial.vercel.app/main',
+    liveUrl: 'https://mr-tasky-production.up.railway.app/',
     liveLabel: 'View Live App',
   },
   {
